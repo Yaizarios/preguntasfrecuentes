@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Preguntas frecuentes</title>
+  <style>
+    body {
+      background-color: #ffcccc; /* rojo claro */
+      font-family: Arial, sans-serif;
+      color: black;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+    }
+    details {
+      background: rgba(0, 0, 0, 0.05);
+      border-radius: 5px;
+      padding: 10px;
+      margin: 10px 0;
+      cursor: pointer;
+    }
+    summary {
+      font-weight: bold;
+      font-size: 18px;
+      color: #00008b; /* azul oscuro */
+    }
+    p {
+      margin-top: 5px;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Dudas y procedimientos de algunas incidencias puntuales (como proceder)</h1>
+
+  <details>
+    <summary>Procedimiento a llevar a cabo ante incidencias que nos traslade AYE O CGI EUSKADI respecto a paradas planificadas o Averías </summary>
+    <p><b>Paradas planificadas:</b></p>
+	<p>En este caso, en cuanto recibamos el aviso de AYE O CGI EUSKADI de dicha parada planificada y el dia que se va a llevar a cabo junto con el horario, nos pondremos en contacto con la entidad correspondiente via teléfono. En caso de que no respondan, podemos revisar en Zendesk la ficha de la organización y ver si disponen de un correo electrónico genérico. Podemos realizar el aviso también desde dicha manera en caso de que no sea posible contactar vía telefónica.</p>
+	<p><b>Avería o averías en varias entidades:</b></p>
+	<p>Si se nos notifica durante nuestro horario laboral de una avería o varias averías en algun entidad, intentaremos ponernos en contacto con ellos vía teléfonica. Es posible que siendo una avería quizás no tengan linea telefónica, si no es posible contactar con ellos, en caso de que se pongan en contacto con nosotros, les informaremos que hemos intentado contactar con ellos vá telefónica para indicarles de la incidencia pero nos ha sido imposible hablar con ellos e informaremos que ya se ha avisado de la incidencia y desde telefónica GI EUSKADI estan gestionandolo. En caso de que no hayan sido avisados aún en CGI EUSKADI, les indicaremos que contacten con ellos para su revisión y aviso.</p>
+  </details>
+  <details>
+    <summary>¿Problemas para acceder a las aplicaciones DFA?</summary>
+	<p>En caso de que tengan problemas para acceder a las aplicaciones DFA se tiene que comprobar lo siguiente:</p>
+    <p>1) El equipo tiene que estar del rango de la 192.168.1.220 a la 192.168.1.240 (cmd -> ipconfig).<br>IMPORTANTE: EN CASO DE QUE NO SE ENCUENTRE DENTRO DEL RANGO, NOSOTROS NO CAMBIAMOS LAS IPS (le comentamos que hable con el informático en caso de que no se encuentre en dichos rangos de IP)</p>
+	<p>2) Revisar si el host y las IPs de host estan bien añadidas</p>
+	<p>3) Revisar si la red tiene acceso a DFA, la prueba mas sencilla seria comprobar si accede a la misma red que su compañero/a.</p>
+	<p>En caso de que las pruebas 1, 2 y 3 estan correctas, realizaremos un ultimo paso: añadiremos en "cmd" los siguientes comandos: route add -p 172.17.4.0 MASK 255.255.255.0 192.168.1.1 y route add -p 172.17.3.0 MASK 255.255.255.0 192.168.1.1</p>
+	<p>Si continua sin poder acceder, le pediremos que reinicie el equipo. Si el problema persiste lo trasladaremos a <span style="color: blue;">RedesCCASA@araba.eus</span></p>
+  </details>
+     <details>
+    <summary>Solicitud traspaso / cambio de un equipo a otro</summary>
+    <p>Si nos trasladan la solicitud de que van a realizar un traspaso de un equipo a otro para que lo use un usuario (lo normal es que sea el mismo usuario) y se realice el traspaso también del antivirus, etc se enviara correo a <span style="color: blue;">mgonzalez@araba.eus</span>  con la siguiente información:</p> 
+	<p>-	Nombre del equipo (viejo y nuevo)</p>
+	<p>-	IP (Viejo y nuevo)</p>
+	<p>-	Sistema operativo</p>
+	<p>-	¿Necesita configurar todo en el nuevo equipo? Acceso a las aplicaciones, correo electronico, etc.</p>
+  </details>
+   <details>
+    <summary>Reseteo contraseña o acceso a Certifica web</summary>
+    <p>Para el reseteo de contraseña o problemas de acceso a Certifica web se traslada por correo a <p style="color: blue;">mpena@araba.eus</p></p>
+	<p>IMPORTANTE: El usuario es el NIF con la letra y luego la contraseña que tengan asignada. En caso de que les indique que se ha caducado les da posibilidad a modificarla</p></p>
+  </details>
+    <details>
+    <summary>¿Pueden acceder a las aplicaciones DFA Consorcios, Juntas administrativas u otros (que no sean Ayuntamientos o cuadrillas)?</summary>
+    <p>Estas entidades NO disponen de una conexión directa con diputación DFA, por tanto, para que accedan a las aplicaciones DFA tienen que utilizar una VPN que se la configura el informático.</p><p>Es importante que sepan que esta decisión es una decisión tomada por diputación.</p>
+  </details>
+  <details>
+    <summary>¿Pueden acceder a través de Wifi a las aplicaciones de DFA?</summary>
+    <p>Tiene que conectarse mediante red del ayuntamiento (es el cable de red facilitado por diputación) no POR WIFI o cualquier red externa. Si no saben cuál que le consulten a la compañera a que red esta ella conectada.
+
+</p>
+  </details>
+
+  <details>
+    <summary>Cuándo configuremos el correo en Outlook si es Windows 11, ¿Cómo lo configuraríamos los parámetros?</summary>
+    <p>En este caso, el primer paso seria añadir la cuenta y posteriormente añadiremos los puertos de entrada y salida.</p>
+  </details>
+
+  <details>
+    <summary>¿Qué realizaremos si nos llaman del Centro de Gestión de Telefónica (CGP)?</summary>
+    <p>Nos indicaran el ayuntamiento que ha tenido problemas de hardware (posiblemente algún problema de conexión).
+
+<br>El CAU llamara a el ayuntamiento y les indicaremos que nos han llamado de telefónica y nos han dicho que ha habido algún pequeño corte en las líneas y si nos pueden confirmar si tienen internet en los equipos. Si está todo OK, llamamos al CGP y confirmamos con ellos el correcto funcionamiento.
+
+<br>Teléfono CGP: 945 160 100</p>
+  </details>
+
+  <details>
+    <summary>¿Qué debemos hacer si un usuario nos traslada un problema en la sede electrónica y se trata de una modificación a realizar por parte de la entidad en la sede?</summary>
+    <p>Enviamos correo a e-tokiadministrazioa@araba.eus</p>
+  </details>
+
+  <details>
+    <summary>¿Qué pasaría si el antivirus detecta un virus en el equipo de un ordenador del ayuntamiento?</summary>
+    <p>NO NOS CONECTAMOS POR REMOTO
+<br>1. Quitar el equipo de la red (desconectar el cable).
+<br>2. Pasar el antivirus en todos los equipos del Ayuntamiento.
+<br>3. Que hable con el informático para notificárselo y que revise el equipo.
+<br>Incidencias
+<br>NOSOTROS Derivar a ServidoresCCASA@araba.eus</p>
+  </details>
+
+  <details>
+    <summary>Accede: Solicitud de fichero de trazas de cualquier error en Gestión de padrones</summary>
+    <p>Visto en el ticket #2535 lo gestiona Jorge Marcos Martinez: jorgemarcos@araba.eus</p>
+  </details>
+
+  <details>
+    <summary>¿A que correos damos soporte?</summary>
+    <p>Solo damos soporte a las cuentas de correo con dominio @ayto.araba.eus. IMPORTANTE NO SE GESTIONAN LOS CORREOS DE @araba.eus</p>
+  </details>
+
+  <details>
+    <summary>Si se producen lentitud en las aplicaciones DFA...</summary>
+    <p>Enviamos correo a RedesCCASA@araba.eus y  ausandizaga@araba.eus</p>
+  </details>
+
+  <details>
+    <summary>Inventario</summary>
+    <p>Llevan chapa (Cxxxx) los equipos que tengan instaladas alguna de las aplicaciones de DFA o el antivirus oficial (TrendMicro).<br>
+El ayuntamiento de Llodio y el de Amurrio tienen chapa genérica.</p>
+  </details>
+    <details>
+    <summary>Problemas de acceso a la VPN (Acceso expirado) para conectarse con otras entidades</summary>
+    <p>Si nos llaman indicando que tienen problemas de acceso a la VPN para conectarse a otra entidad, a priori lo tiene que revisar los informaticos de ambas entidades. En caso de que no consigan solventar el problema (IMPORTANTE RECOGER TODA LA INFORMACIÓN POSIBLE RECABADA POR EL INFORMATICO), lo trasladaremos a REDES como ultima alternativa. </p>
+  </details>
+      <details>
+    <summary>¿Se puede habilitar en eXperta extensiones cpg”, “.dbf”, “.prj”, “.shp”, “.shx”? </summary>
+<p>
+- No se recomienda habilitar esas extensiones en Experta porque:<br><br>
+&nbsp;&nbsp;o A diferencia del PDF, no se pueden marcar con el número de registro de entrada o CSV sobre el propio documento. (Se le da un n.º de registro y CSV pero sólo se puede ver en el menú de propiedades de la aplicación, no impreso en el propio documento.)<br>
+&nbsp;&nbsp;o No se pueden firmar, notificar, etc.<br>
+&nbsp;&nbsp;o No se pueden incluir dentro del documento PDF de índice del expediente, ni subir al Juzgado porque su plataforma no admite esas extensiones.<br>
+&nbsp;&nbsp;o Son documentos de “trabajo”, por ejemplo, un “.prj.” de Autocad. No tendría sentido firmarlos, notificarlos pero por tanto tampoco gestionarlos en Experta.<br><br>
+
+- Las alternativas son:<br><br>
+&nbsp;&nbsp;o Convertirlos previamente a PDF (deberían hacerlo ellos con aquellos documentos que permitan sus editores, Experta no realiza conversiones automáticas de estas extensiones a PDF).<br>
+&nbsp;&nbsp;o Guardarlos en sus carpetas de trabajo y añadir un documento al expediente con un listado de los documentos aportados y su ruta de red.
+</p>
+  </details>
+      <details>
+    <summary>Problemas de acceso a Modelos Fiscales o incidencias varias sobre dicha plataforma</summary>
+    <p>Tienen que enviar un mail a <span style="color: blue;">diputaciondigital@araba.eus</span> (para que se le pueda atender tienen que aportar la siguiente información: nombre, apellidos, DNI y teléfono de contacto)
+También pueden contactar llamando al 945 569 028 de lunes a viernes de 8:15 a 14:30 horas, excepto festivo. </p>
+  </details>
+        <details>
+    <summary>Problemas para acceder a una carpeta compartida de la Junta Administrativa enviada por un usuario de Diputación; TrukeaBerria (SharePoint)</summary>
+    <p>Si nos llama un usuario de la Junta administrativa indicando que no tienen acceso a una carpeta compartida que les ha enviado un usuario de diputación en relación al Sharepoint de TrukeaBerria como se indica en las imagenes que veis a continuación: </p>
+	<p><img src="imagenes/carpeta compartida.png" alt="carpeta compartida" width="700" height="500"></p>
+	<p><img src="imagenes/acceso carpeta compartida.png" alt="acceso carpeta compartida" width="700" height="500"></p>
+	<p>Le indicamos que se ponga en contacto con el usuario de Diputación que le ha enviado dicha información para que, desde diputación, habran una incidencia al CAU de DFA <span style="color: blue;">cau@araba.eus</span>. <b>IMPORTANTE: LO TIENEN QUE HACER DESDE DIPUTACIÓN ESTA APERTURA DE INCIDENCIA, DESDE EL LADO DONDE EL USUARIO LE ENVIA LA INFORMACIÓN NO REALIZA LA APERTURA DE INCIDENCIA EL USUARIO DE LA JUNTA ADMINISTRATIVA.</b></p>
+  </details>
+    <details>
+    <summary>IMPORTANTE: Altas al solicitarse a AYE para aplicaciones</summary>
+    <p>Es importante que nos respondan con los datos y el dominio ARABAKOUDALAK.</p>
+  </details>
+
+</body>
+</html>
